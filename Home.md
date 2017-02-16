@@ -7,18 +7,6 @@ Charlotte Webcrawler
 Our Charlotte Webcrawler is a program made not just with programmers in mind, but also those who want an easy way to automate their internet experience. Charlotte has eight  More specifically, it’s a great open source and multipurpose tool.
 Ideally Charlotte will be small and have only a few, but massively useful features.
 
-## Prerequisites
-* HTML
-  * https://www.tutorialspoint.com/html/
-* Fundamental Understanding of Web Scraping
-  * https://en.wikipedia.org/wiki/Web_scraping
-* Know how to do basic webscraping
-  * Python3 + BeautifulSoup4
-  * http://www.pythonforbeginners.com/beautifulsoup/beautifulsoup-4-python
-  * Java + Juant(?) 
-  * http://jaunt-api.com/ 
-…
-
 ## Features
 
 * The extension allows you to perform webscraping without any programming knowledge whatsoever.
