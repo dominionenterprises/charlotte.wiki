@@ -5,26 +5,11 @@ https://docs.google.com/document/d/1N4LGDlacGs5woCnKOIP5JWf_a4y2dCdrjfjuvnkeSAE/
 Charlotte Webcrawler
 
 Our Charlotte Webcrawler is a program made not just with programmers in mind, but also those who want an easy way to automate their internet experience. Charlotte has eight  More specifically, it’s a great open source and multipurpose tool.
-Ideally Charlotte will be small and have only a few, but massively useful features.
-
-## Features
-
-* The extension allows you to perform webscraping without any programming knowledge whatsoever.
-* You simply define HOW the information is obtained and what you’re calling it and Charlotte will do the rest.
-* After scraping any page on the internet you can create a module that shows you the data you’ve scraped.
-* The page is just an HTML file with the Charlotte webcrawler API built into it fetching the information
-* There are 3 types of modules (selectable from the Chrome omnibar button):
-1. Generic - Displays information fetched once it’s open
-1. Notification - Periodically checks if information on a page has changed and then displays a message
-1. Feed - ?
-These modules are easily sharable.
-For developers: Export your webscraping code to one of several languages including Python, Java, and C. 
+Ideally, Charlotte will be small and have only a few, but massively useful features.
 
 
 
-Troubleshooting:
-AJAX Requests/Dynamic Webpages are hard to predict
-Charlotte could have the ability to ‘scroll’ and ‘wait’ for webpages to load
+
 
 Charlotte would have two parts:
 
