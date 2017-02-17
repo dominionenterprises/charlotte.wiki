@@ -1,10 +1,13 @@
 Welcome to the #blessed team's Charlotte Web Scraper Wiki!
 
-# Charlotte Webcrawler
+# Charlotte Web crawler
 
-Our Charlotte Webcrawler is a program made not just with programmers in mind, but also those who want an easy way to automate their internet experience. Charlotte is an open-source project intended to be small and have only a few, but massively useful features. 
+Our Charlotte Web crawler is a program made not just with programmers in mind, but also those who want an easy way to automate their internet experience. Charlotte is an open-source project intended to be small and has only a few, but massively useful features. 
 
-Charlotte is composed of two main parts 1) a Chrome browser extension and 2) an API outward (similar to IFTTT)
+Charlotte is composed of two main parts:
+
+1. A Chrome browser extension
+2. An API outward (similar to IFTTT)
 
 ## Chrome Extension
 A Chrome browser extension
